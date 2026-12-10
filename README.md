@@ -17,8 +17,6 @@ to real-world Python AI/ML projects.
 3 hours per day.
 
 ## Progress
-- Day 1: Learning Git fundamentals.## Learning Roadmap
-
 - Day 1: Git fundamentals
 - Day 2: Terminal fundamentals
 - Day 3: Git change management
