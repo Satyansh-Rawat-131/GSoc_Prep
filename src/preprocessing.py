@@ -1,5 +1,1 @@
-def normalize_value(value, maximum):
-    if maximum == 0:
-        raise ValueError("Maximum cannot be zero")
-
-    return value / maximum
+print("created it inside a diff branch ")
